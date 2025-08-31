@@ -40,6 +40,7 @@ def test_connection():
         doc.save()
         print("📄 测试文档已保存")
         print("📄 测试一下git版本提交功能")
+        print("目前所处的分支是dev分支")
         # 执行搜索
         s = Search(index='test_articles').query("match", title="测试")
         response = s.execute()
